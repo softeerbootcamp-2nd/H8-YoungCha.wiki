@@ -18,7 +18,7 @@
 <li>디자인</li>
 </ul>
 
-<h3☕️ Meetings</h3>
+<h3>☕️ Meetings</h3>
 <ul>
 <li>1주차</li>
 <li>2주차</li>
