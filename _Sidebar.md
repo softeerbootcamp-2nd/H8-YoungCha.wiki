@@ -17,3 +17,18 @@
 <li>기획</li>
 <li>디자인</li>
 </ul>
+
+<h3☕️ Meetings</h3>
+<ul>
+<li>1주차</li>
+<li>2주차</li>
+<li>3주차</li>
+<li>4주차</li>
+</ul>
+
+<h3>🛠️ Stacks</h3>
+<ul>
+<li>FE</li>
+<li>BE</li>
+<li>Android</li>
+</ul>
