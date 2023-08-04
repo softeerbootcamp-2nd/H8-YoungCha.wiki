@@ -4,13 +4,13 @@
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/FE'>FE</a></li>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/BE'>BE</a></li>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/Android'>Android</a></li>
-</ul>
+</ul>ig
 
 <h3>📐 Rules</h3>
 <ul>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0'>그라운드룰</a></li>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%ED%98%91%EC%97%85%EC%A0%84%EB%9E%B5'>협업전략</a></li>
-<li>[[코드 컨벤션|코드컨벤션]]</li>
+<li>[[코드 컨벤션|코드 컨벤션]]</li>
 </ul>
 
 <h3>🎨 Designs</h3>
