@@ -29,7 +29,7 @@
 
 <h3>🛠️ Stacks</h3>
 <ul>
-<li>FE</li>
+<li>[[FE|FE 기술 스택]]</li>
 <li>BE</li>
 <li>Android</li>
 </ul>
