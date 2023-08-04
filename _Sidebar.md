@@ -4,7 +4,7 @@
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/FE'>FE</a></li>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/BE'>BE</a></li>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/Android'>Android</a></li>
-</ul>ig
+</ul>
 
 <h3>📐 Rules</h3>
 <ul>
