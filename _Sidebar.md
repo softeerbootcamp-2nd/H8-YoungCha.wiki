@@ -35,7 +35,7 @@
 </ul>
 
 ### 📒 데일리 개인 회고
-- [2주차]()
+- [2주차](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 - [3주차]()
 - [4주차]()
 
