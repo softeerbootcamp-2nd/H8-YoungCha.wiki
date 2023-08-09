@@ -35,9 +35,7 @@
 </ul>
 
 ### 데일리 개인 회고
-- [1주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- [2주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- [3주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- [4주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- [5주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- [6주차](https://github.com/boostcampwm-2022/web25-SCOPA/wiki/6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- [2주차]
+- [3주차]
+- [4주차]
+
