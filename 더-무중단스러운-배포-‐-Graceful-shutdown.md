@@ -1,4 +1,4 @@
-# Docker graceful shutdown
+# Spring Boot graceful shutdown
 
 프로젝트에서 무중단 배포를 구성했는데, 많은 데이터로 인해 캐시가 되지 않으면 10초까지도 걸릴 수 있는 API가 있었다. 그렇다면 API 요청 도중에 스프링 부트 컨테이너가 내려가면 어떻게 되는지 실험해봤다.
 ![graceful](https://github.com/softeerbootcamp-2nd/H8-YoungCha/assets/63232876/9ad3bbc7-7e42-4daa-852e-e38809a09f4b)
