@@ -34,7 +34,7 @@
 <h3>🛠️ Stacks</h3>
 <ul>
 <li>[[FE|FE 기술 스택]]</li>
-<li>BE</li>
+<li>[[BE|BE 기술 스택]]</li>
 <li>Android</li>
 </ul>
 
