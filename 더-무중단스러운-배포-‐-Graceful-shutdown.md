@@ -208,7 +208,7 @@ echo "현재 container : $(curl -s http://localhost/profile)"
 
 # 추가된 코드
 echo "spring1 container 삭제"
-docker compose -f docker-compose.local.yml rm -s -v -f spring1
+docker compose -f docker-compose.graceful.yml rm -s -v -f spring1
 
 wait
 
@@ -268,7 +268,7 @@ docker에서 graceful shutdown 위한 방법으로 `docker stop`을 활용하면
 
 # 해당 코드 삭제
 # echo "spring1 container 삭제"
-# docker compose -f docker-compose.local.yml rm -s -v -f spring1
+# docker compose -f docker-compose.graceful.yml rm -s -v -f spring1
 
 # 변경점
 echo "spring1 container 삭제"
