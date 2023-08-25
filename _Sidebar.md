@@ -41,4 +41,5 @@
 - [[4주차|4주차 데일리 개인 회고]]
 
 
-### 📕 개발 일지
+### 📋 개발 일지
+- [더 무중단스러운 배포를 위한 graceful shutdown](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%8D%94-%EB%AC%B4%EC%A4%91%EB%8B%A8%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EB%B0%B0%ED%8F%AC-%E2%80%90-Graceful-shutdown)
