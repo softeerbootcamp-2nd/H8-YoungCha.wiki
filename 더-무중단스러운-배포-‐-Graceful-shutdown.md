@@ -287,7 +287,7 @@ nginx에는 똑같은 로그가 적혀있었고 response.txt에는 똑같이 `50
 
 문제는 Spring boot에 있었다. Spring boot는 기본적으로 `SIGTERM`명령을 받으면 모든 스레드를 즉시 종료시킨다.
 
-Spring boot 2.3 이상부터는 yml 파일의 해당 설정을 통해 간단하게 graceful shutdown을 적용할 수 있다. 그 이하 버전에서는 종료 과정을 [어플리케이션에서 구현](https://blog.marcosbarbero.com/graceful-shutdown-spring-boot-apps/)](https://blog.marcosbarbero.com/graceful-shutdown-spring-boot-apps/)해야 한다.
+Spring boot 2.3 이상부터는 yml 파일의 해당 설정을 통해 간단하게 graceful shutdown을 적용할 수 있다. 그 이하 버전에서는 종료 과정을 [어플리케이션에서 구현](https://blog.marcosbarbero.com/graceful-shutdown-spring-boot-apps/)해야 한다.
 
 ```yaml
 server:
