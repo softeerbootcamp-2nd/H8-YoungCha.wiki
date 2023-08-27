@@ -21,7 +21,7 @@
 
 ### 📋 개발 일지
 - [더 무중단스러운 배포를 위한 graceful shutdown](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%8D%94-%EB%AC%B4%EC%A4%91%EB%8B%A8%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EB%B0%B0%ED%8F%AC-%E2%80%90-Graceful-shutdown)
-
+- [실전, 쿼리 가속도 업!](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%8B%A4%EC%A0%84,-%EC%BF%BC%EB%A6%AC-%EA%B0%80%EC%86%8D%EB%8F%84-%EC%97%85!)
 
 <h3>☕️ Meetings</h3>
 <ul>
