@@ -66,8 +66,6 @@ services:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf
       - ./nginx/conf.d/application.conf:/etc/nginx/conf.d/application.conf
       - ./nginx/conf.d/service-url.inc:/etc/nginx/conf.d/service-url.inc
-    environment:
-      - TZ=Asia/Seoul
     networks:
       - local
 
