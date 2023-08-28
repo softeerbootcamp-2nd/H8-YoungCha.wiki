@@ -78,7 +78,7 @@ networks:
 
 그리고 local 환경에서 사용할 nginx도 설정했다.
 
-### nginx/local/nginx.conf
+### nginx/nginx.conf
 
 ```bash
 user  nginx;
@@ -115,7 +115,7 @@ http {
 }
 ```
 
-### nginx/local/conf.d/application.conf
+### nginx/conf.d/application.conf
 
 ```bash
 server {
@@ -136,7 +136,7 @@ server {
 }
 ```
 
-### nginx/local/conf.d/service_url.inc
+### nginx/conf.d/service_url.inc
 
 ```bash
 set $service_url http://host.docker.internal:8081;
