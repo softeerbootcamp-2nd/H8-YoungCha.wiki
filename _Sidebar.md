@@ -1,11 +1,3 @@
-<h2><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki'>🏠 Home</a></h2>
-<h3>👨‍👨‍👧‍👦 Team</h3>
-<ul>
-<li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/FE'>FE</a></li>
-<li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/BE'>BE</a></li>
-<li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/Android'>Android</a></li>
-</ul>
-
 <h3>📐 Rules</h3>
 <ul>
 <li><a href='https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0'>그라운드룰</a></li>
