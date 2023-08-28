@@ -144,7 +144,6 @@ test를 위해 요청에 10초가 걸리는 API를 만들었다.
 
 ```java
 @RestController
-@RequiredArgsConstructor
 public class ProfileController {
 
   @GetMapping("wait")
