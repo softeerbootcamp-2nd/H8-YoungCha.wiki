@@ -147,11 +147,9 @@ test를 위해 요청에 10초가 걸리는 API를 만들었다.
 @RequiredArgsConstructor
 public class ProfileController {
 
-	...
-
   @GetMapping("wait")
   String waiting() throws InterruptedException {
-		System.out.println("waiting");
+    System.out.println("waiting");
     final int TEN_SEC = 1000 * 10;
     Thread.sleep(TEN_SEC);
     return "success";
