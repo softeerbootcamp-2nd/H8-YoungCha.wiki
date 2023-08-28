@@ -19,7 +19,3 @@
 - 체크인 : 월-금 10:00
 - 회의 : 17:00 ~ 18:00
 - 스크럼 : 월-금 10:00 ~ 10:30
-
-### ERDiagram
-
-https://www.erdcloud.com/d/poaEiMCwoJ96XidLE
