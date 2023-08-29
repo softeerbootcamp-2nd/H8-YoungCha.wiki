@@ -5,15 +5,14 @@
 
 ## 해결 방법
 해당 문제를 해결하기 위해 다음과 같은 Car 데이터 클래스를 설계했습니다.
-<pre>
+```kotlin
 data class Car(
     val name: String,
     val type: String,
     val mainOptions: List<Map<String, List<OptionInfo>>> = emptyList(),
     val subOptions: List<Map<String, List<OptionInfo>>> = emptyList()
 )
-</pre>
-
+```
 위 Car 데이터 클래스는 차량의 이름과, 타입(SUV, 전기차 etc..), 차량에 대한 필수 메인 옵션, 사용자가 선택할 수 있는 선택 옵션을 포함하고 있습니다. 이와 같이 클래스를 설계 했을 경우 장점은 동적으로 각 차량에 대한 부품을 관리할 수 있다는 것 입니다.
 예를 들어 "파워 트레인", "구동 방식", "바디 타입", "외장 색상", "내장 색상", "휠 선택"과 같은 필수 옵션이 있다면 mainOptions의 key값으로 해당 부품에 대한 이름을 넣어주고 value로 해당 부품에 대한 옵션 정보를 입력합니다. ex) Key: "파워 트레인", Value: "디젤 2.2", "가솔린" 
 이 데이터 클래스 구조를 통해 API 응답에 따라 mainOptions의 각 키를 사용하여 동적으로 탭을 생성하며, 해당 키에 해당하는 값(옵션 정보)을 사용하여 화면에 내용을 동적으로 표시할 수 있습니다.
