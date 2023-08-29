@@ -21,6 +21,7 @@
 - [AOS - API 요청에 따른 동적 탭 생성](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/API-%EC%9A%94%EC%B2%AD%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%8F%99%EC%A0%81-%ED%83%AD-%EB%B3%80%ED%99%94)
 - [FE - 나도 오픈소스 개발자? (NPM 배포기)](<https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%82%98%EB%8F%84-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B0%9C%EB%B0%9C%EC%9E%90%3F-(NPM-%EB%B0%B0%ED%8F%AC%EA%B8%B0)>)
 - [[FE - 합성 컴포넌트에 스토리북 한 스푼 🥄|합성 컴포넌트에 스토리북 한 스푼 🥄]]
+- [FE - Tailwind CSS 찐하게 사용해보기](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/FE-%E2%80%90-Tailwind-CSS-찐하게-사용해보기)
 
 <h3>🛠️ Stacks</h3>
 <ul>
