@@ -122,8 +122,6 @@ server {
 
     include /etc/nginx/conf.d/service-url.inc;
 
-   ...
-
     location / {
         resolver            127.0.0.11;
         proxy_http_version  1.1;
