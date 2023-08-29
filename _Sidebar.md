@@ -15,7 +15,7 @@
 - [무중단 배포에 대해 알아보자!](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90!)
 - [더 무중단스러운 배포를 위한 graceful shutdown](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%8D%94-%EB%AC%B4%EC%A4%91%EB%8B%A8%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EB%B0%B0%ED%8F%AC-%E2%80%90-Graceful-shutdown)
 - [실전, 쿼리 가속도 업!](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%8B%A4%EC%A0%84,-%EC%BF%BC%EB%A6%AC-%EA%B0%80%EC%86%8D%EB%8F%84-%EC%97%85!)
-- [안드로이드 네트워크 연결] (https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%97%B0%EA%B2%B0)
+- [안드로이드 네트워크 연결](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%97%B0%EA%B2%B0)
 
 <h3>🛠️ Stacks</h3>
 <ul>
