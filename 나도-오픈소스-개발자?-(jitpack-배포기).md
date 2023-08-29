@@ -47,7 +47,7 @@ TextView의 확장함수로 특정 키워드에 특정 스타일을 적용한 �
 - `build.gradle` 파일에 라이브러리의 버전, `artifactId`, `groupId` 등 필요한 정보를 명시합니다.
 - 필요한 경우, `.yml` 파일 또는 `pom.xml`을 통해 추가 설정을 진행합니다.
 
-### `pom.xml`
+- #### `pom.xml`
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
@@ -61,7 +61,7 @@ TextView의 확장함수로 특정 키워드에 특정 스타일을 적용한 �
 </project>
 ```
 
-### `jitpack.yml`
+- #### `jitpack.yml`
 ```
 jdk:
   - openjdk17
