@@ -17,6 +17,7 @@
 - [실전, 쿼리 가속도 업!](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%8B%A4%EC%A0%84,-%EC%BF%BC%EB%A6%AC-%EA%B0%80%EC%86%8D%EB%8F%84-%EC%97%85!)
 - [안드로이드 네트워크 연결](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%97%B0%EA%B2%B0)
 - [AOS - API 요청에 따른 동적 탭 생성](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/API-%EC%9A%94%EC%B2%AD%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%8F%99%EC%A0%81-%ED%83%AD-%EB%B3%80%ED%99%94)
+- [FE- 나도 오픈소스 개발자? (NPM 배포기)](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%82%98%EB%8F%84-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B0%9C%EB%B0%9C%EC%9E%90%3F-(NPM-%EB%B0%B0%ED%8F%AC%EA%B8%B0))
 
 <h3>🛠️ Stacks</h3>
 <ul>
