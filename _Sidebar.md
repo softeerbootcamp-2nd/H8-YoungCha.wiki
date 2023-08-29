@@ -12,13 +12,14 @@
 </ul>
 
 ### 📋 개발 일지
+
 - [무중단 배포에 대해 알아보자!](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90!)
 - [더 무중단스러운 배포를 위한 graceful shutdown](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%8D%94-%EB%AC%B4%EC%A4%91%EB%8B%A8%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EB%B0%B0%ED%8F%AC-%E2%80%90-Graceful-shutdown)
 - [실전, 쿼리 가속도 업!](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%8B%A4%EC%A0%84,-%EC%BF%BC%EB%A6%AC-%EA%B0%80%EC%86%8D%EB%8F%84-%EC%97%85!)
 - [안드로이드 네트워크 연결](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%97%B0%EA%B2%B0)
 - [AOS - API 요청에 따른 동적 탭 생성](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/API-%EC%9A%94%EC%B2%AD%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%8F%99%EC%A0%81-%ED%83%AD-%EB%B3%80%ED%99%94)
-- [FE - 나도 오픈소스 개발자? (NPM 배포기)](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%82%98%EB%8F%84-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B0%9C%EB%B0%9C%EC%9E%90%3F-(NPM-%EB%B0%B0%ED%8F%AC%EA%B8%B0))
-- [FE - 합성 컴포넌트에 스토리북 한 스푼 🥄](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/합성-컴포넌트에-스토리북-한-스푼-🥄)
+- [FE - 나도 오픈소스 개발자? (NPM 배포기)](<https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/%EB%82%98%EB%8F%84-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B0%9C%EB%B0%9C%EC%9E%90%3F-(NPM-%EB%B0%B0%ED%8F%AC%EA%B8%B0)>)
+- [[FE - 합성 컴포넌트에 스토리북 한 스푼 🥄|합성 컴포넌트에 스토리북 한 스푼 🥄]]
 
 <h3>🛠️ Stacks</h3>
 <ul>
@@ -32,5 +33,3 @@
 - [2주차](https://github.com/softeerbootcamp-2nd/H8-YoungCha/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 - [[3주차|3주차 데일리 개인 회고]]
 - [[4주차|4주차 데일리 개인 회고]]
-
-
