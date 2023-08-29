@@ -138,20 +138,31 @@ server {
 set $service_url http://host.docker.internal:8081;
 ```
 
-test를 위해 요청에 10초가 걸리는 API를 만들었다.
+test를 위해 프로필 확인 API와 요청에 10초가 걸리는 API를 만들었다.
 
 ```java
 @RestController
+@RequiredArgsConstructor
 public class ProfileController {
 
-  @GetMapping("wait")
-  String waiting() throws InterruptedException {
+    private final Environment env;
 
-    System.out.println("waiting");
-    final int TEN_SEC = 1000 * 10;
-    Thread.sleep(TEN_SEC);
-    return "success";
-  }
+    @GetMapping
+    String profile() {
+        String[] activeProfiles = env.getActiveProfiles();
+        List<String> springProfiles = List.of("spring1", "spring2");
+        return Arrays.stream(activeProfiles).filter(springProfiles::contains).findAny()
+                .orElse("spring1");
+    }
+
+    @GetMapping("wait")
+    String waiting() throws InterruptedException {
+
+        System.out.println("waiting");
+        final int TEN_SEC = 1000 * 10;
+        Thread.sleep(TEN_SEC);
+        return "success";
+    }
 }
 ```
 
