@@ -1,4 +1,4 @@
-안녕하세요. 프론트엔드 팀의 배성현 입니다. 
+안녕하세요. 프론트엔드 팀의 **배성현** 입니다. 
 
 이번 프로젝트에서 '백카사전'이라는 기획이 있어 이 부분을 어떻게 **라이브러리화** 했는지 과정에 대해 적어보려고 합니다.
 
@@ -79,5 +79,9 @@ version의 경우 major.minor.patch 로 구성되어 있습니다.
 
 
 위와 같이 작성을 한뒤 터미널에서 npm pulbish 명령어를 사용하면 다음과 같이 배포가 된 것을 확인할 수 있습니다.
+
+## <a href='https://www.npmjs.com/package/react-dictionary'> npm사이트 </a>
+
+<img width="1675" alt="스크린샷 2023-08-29 오후 4 10 00" src="https://github.com/softeerbootcamp-2nd/H8-YoungCha/assets/37887690/006deacc-7e8d-4926-9b9d-29decaf1b3fb">
 
 
