@@ -2,8 +2,6 @@
 
 이번 프로젝트에서 '백카사전'이라는 기획이 있어 이 부분을 어떻게 **라이브러리화** 했는지 과정에 대해 적어보려고 합니다.
 
-https://www.npmjs.com/package/react-dictionary
-
 ## 백카사전
 <img src = 'https://github.com/bae-sh/react-dictionary/assets/37887690/7449bea3-a8bb-4b41-9a0e-7809b199d2d8' width='500px'/>
 
