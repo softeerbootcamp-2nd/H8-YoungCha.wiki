@@ -19,3 +19,6 @@
 - 체크인 : 월-금 10:00
 - 회의 : 17:00 ~ 18:00
 - 스크럼 : 월-금 10:00 ~ 10:30
+
+#### ERDiagram
+![스크린샷 2023-09-15 144036](https://github.com/softeerbootcamp-2nd/H8-YoungCha/assets/63232876/95c6faa8-b76e-4748-aca2-8c4fa7e2218d)
